@@ -50,3 +50,7 @@ pnpm run preview
 ## Credit
 
 This site started from the official Astro Blog template, inspired by the Bear Blog theme.
+
+## License
+
+Licensed under the [Apache-2.0](LICENSE) License.
