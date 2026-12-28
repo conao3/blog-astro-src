@@ -37,15 +37,15 @@ pnpm run preview
 
 ### Home
 
-[images/home.png]
+![Home](images/home.png)
 
 ### Post
 
-[images/post.png]
+![Post](images/post.png)
 
 ### MDX
 
-[images/mdx.png]
+![Mdx](images/mdx.png)
 
 ## Credit
 
