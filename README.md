@@ -1,70 +1,52 @@
 <p align="center"><img src="docs/assets/banner.png" alt="blog-astro-src: A personal blog built with Astro for Markdown and MDX posts" width="880"></p>
-
 <p align="center"><strong>A personal blog built with Astro for Markdown and MDX posts</strong></p>
-
 <p align="center"><a href="https://github.com/conao3/blog-astro-src/stargazers"><img src="https://img.shields.io/github/stars/conao3/blog-astro-src?style=flat" alt="GitHub stars"></a></p>
+<p align="center"><a href="#quick-start">Quick Start</a> | <a href="#features">Features</a> | <a href="#screenshots">Screenshots</a> | <a href="#credit">Credit</a></p>
 
-<p align="center"><a href="#features">Features</a> | <a href="#getting-started">Getting Started</a> | <a href="#learn-more">Learn More</a> | <a href="#credit">Credit</a></p>
+# blog-astro-src
 
-<h1>blog-astro-src</h1>
+Maintaining a static technical blog with syntax-highlighted code, mathematical notation, and interactive MDX components often requires wiring together separate build pipelines. `blog-astro-src` is the Astro 7 source repository for [a.conao3.com](https://a.conao3.com), combining Markdown and MDX authoring with React, Expressive Code, KaTeX, sitemap generation, and RSS feeds.
 
-A personal blog built with [Astro](https://astro.build), based on the official Astro Blog template.
+## Quick Start
+
+This repository requires Node.js `>=26` and enforces `pnpm` (`only-allow pnpm`). Install dependencies and start the local development server:
+
+```sh
+git clone https://github.com/conao3/blog-astro-src.git
+cd blog-astro-src
+pnpm install
+pnpm run dev
+```
+
+Build the production site and preview the generated output locally:
+
+```sh
+pnpm run build
+pnpm run preview
+```
 
 ## Features
 
-![Blog post with a hero image, title, and publish date](images/post.png)
+- Static site generation powered by Astro 7 for Markdown and MDX posts
+- React integration for interactive components inside MDX articles
+- Code block highlighting with Expressive Code
+- Mathematical typesetting via KaTeX
+- Automatic XML sitemap and RSS feed generation
 
-![MDX post with a highlighted code block, KaTeX math, a callout, a button, and a flow chart](images/mdx.png)
+## Screenshots
 
-Screenshots show a local build filled with sample posts.
+### Home
 
-- Minimal, clean styling
-- Excellent Lighthouse performance scores
-- SEO-friendly with canonical URLs and OpenGraph data
-- Sitemap and RSS Feed support
-- Markdown and MDX support
+[images/home.png]
 
-## Project Structure
+### Post
 
-```
-├── public/
-├── src/
-│   ├── components/
-│   ├── content/
-│   ├── layouts/
-│   └── pages/
-├── astro.config.mjs
-├── package.json
-└── tsconfig.json
-```
+[images/post.png]
 
-- `src/pages/` - Astro and Markdown files that become routes based on their file names
-- `src/components/` - Reusable Astro, React, Vue, Svelte, or Preact components
-- `src/content/` - Content collections for blog posts and other documents
-- `public/` - Static assets like images
+### MDX
 
-## Getting Started
-
-All commands are run from the project root:
-
-| Command                | Action                                           |
-| :--------------------- | :----------------------------------------------- |
-| `npm install`          | Install dependencies                             |
-| `npm run dev`          | Start local dev server at `localhost:3000`       |
-| `npm run build`        | Build production site to `./dist/`               |
-| `npm run preview`      | Preview build locally before deploying           |
-| `npm run astro ...`    | Run CLI commands like `astro add`, `astro check` |
-
-![Home page listing blog posts by date](images/home.png)
-
-Screenshots show a local build filled with sample posts.
-
-## Learn More
-
-- [Astro Documentation](https://docs.astro.build)
-- [Astro Discord Community](https://astro.build/chat)
-- [Content Collections Guide](https://docs.astro.build/en/guides/content-collections/)
+[images/mdx.png]
 
 ## Credit
 
-This theme is based on [Bear Blog](https://github.com/HermanMartinus/bearblog/).
+This site started from the official Astro Blog template, inspired by the Bear Blog theme.
